@@ -1,0 +1,26 @@
+[
+  { "id": "p1", "name": "Grain-Free Salmon Kibble", "category": "Dog/Cat Food", "price": 1899, "emoji": "🍖", "description": "Salmon-first recipe with omega-3s for a shinier coat. 3kg bag." },
+  { "id": "p2", "name": "Kitten Starter Formula", "category": "Dog/Cat Food", "price": 1299, "emoji": "🥣", "description": "Soft kibble sized for kittens under 6 months, DHA-enriched." },
+  { "id": "p3", "name": "Senior Joint Care Blend", "category": "Dog/Cat Food", "price": 2199, "emoji": "🍗", "description": "Glucosamine and chondroitin added for older joints." },
+  { "id": "p4", "name": "Wet Food Variety Pack", "category": "Dog/Cat Food", "price": 1599, "emoji": "🥫", "description": "12-can pack, chicken, tuna, and beef, no artificial colour." },
+
+  { "id": "p5", "name": "Squeaky Duck Plushie", "category": "Toys", "price": 499, "emoji": "🦆", "description": "Soft plush with a built-in squeaker, safe stitched eyes." },
+  { "id": "p6", "name": "Feather Wand Teaser", "category": "Toys", "price": 349, "emoji": "🪶", "description": "Bounces and flutters to trigger natural pounce instinct." },
+  { "id": "p7", "name": "Puzzle Treat Ball", "category": "Toys", "price": 899, "emoji": "🎾", "description": "Adjustable difficulty, dispenses kibble as your pet rolls it." },
+  { "id": "p8", "name": "Rope Tug Trio", "category": "Toys", "price": 599, "emoji": "🪢", "description": "Three cotton rope toys for tugging, fetch, and chew relief." },
+
+  { "id": "p9", "name": "Oatmeal Shampoo 500ml", "category": "Grooming Essentials", "price": 749, "emoji": "🧴", "description": "Soothes sensitive, itchy skin with colloidal oatmeal." },
+  { "id": "p10", "name": "Deshedding Brush", "category": "Grooming Essentials", "price": 1099, "emoji": "🪮", "description": "Stainless teeth reach the undercoat without pulling skin." },
+  { "id": "p11", "name": "Nail Clipper + Guard", "category": "Grooming Essentials", "price": 649, "emoji": "✂️", "description": "Safety guard prevents over-cutting, for cats and small dogs." },
+  { "id": "p12", "name": "Ear Cleaning Wipes", "category": "Grooming Essentials", "price": 399, "emoji": "🧻", "description": "Alcohol-free wipes, 60 count, vet-recommended pH balance." },
+
+  { "id": "p13", "name": "Quilted Cave Bed", "category": "Bedding and Apparel", "price": 2499, "emoji": "🛏️", "description": "Machine-washable cover, memory foam base, size M." },
+  { "id": "p14", "name": "Fleece Winter Hoodie", "category": "Bedding and Apparel", "price": 899, "emoji": "🧥", "description": "Warm fleece with leash hole, sizes XS to L." },
+  { "id": "p15", "name": "Orthopedic Mat", "category": "Bedding and Apparel", "price": 3199, "emoji": "🛌", "description": "Supportive foam for senior pets or post-surgery recovery." },
+  { "id": "p16", "name": "Reflective Rain Coat", "category": "Bedding and Apparel", "price": 1199, "emoji": "🌧️", "description": "Waterproof shell with reflective strip for evening walks." },
+
+  { "id": "p17", "name": "Daily Multivitamin Chews", "category": "Health Supplements", "price": 999, "emoji": "💊", "description": "30-day supply, supports immunity and coat health." },
+  { "id": "p18", "name": "Hip & Joint Softgels", "category": "Health Supplements", "price": 1349, "emoji": "🦴", "description": "Glucosamine softgels for active or ageing joints." },
+  { "id": "p19", "name": "Probiotic Digestive Aid", "category": "Health Supplements", "price": 1099, "emoji": "🌿", "description": "Balances gut flora, helpful after antibiotics or diet change." },
+  { "id": "p20", "name": "Calming Chews", "category": "Health Supplements", "price": 849, "emoji": "🌙", "description": "Chamomile and L-theanine for thunderstorms or travel days." }
+]

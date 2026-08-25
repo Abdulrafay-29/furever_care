@@ -1,0 +1,10 @@
+[
+  { "id": "a1", "name": "Biscuit", "type": "Dog", "age": "2 years", "breed": "Beagle mix", "emoji": "🐶", "description": "Loves belly rubs and long walks. Good with kids and other dogs." },
+  { "id": "a2", "name": "Misty", "type": "Cat", "age": "1 year", "breed": "Domestic Shorthair", "emoji": "🐱", "description": "Shy at first, a total lap cat once she trusts you." },
+  { "id": "a3", "name": "Thumper", "type": "Rabbit", "age": "8 months", "breed": "Holland Lop", "emoji": "🐰", "description": "Litter-trained and curious, needs a quiet, safe space to hop." },
+  { "id": "a4", "name": "Rocky", "type": "Dog", "age": "4 years", "breed": "Bull Terrier mix", "emoji": "🐕", "description": "Energetic and playful, best suited to an active household." },
+  { "id": "a5", "name": "Luna", "type": "Cat", "age": "3 years", "breed": "Persian", "emoji": "🐈", "description": "Calm, quiet, and great for a first-time cat owner." },
+  { "id": "a6", "name": "Nibbles", "type": "Rabbit", "age": "1 year", "breed": "Mini Rex", "emoji": "🐇", "description": "Velvety fur, loves fresh herbs and gentle handling." },
+  { "id": "a7", "name": "Coco", "type": "Dog", "age": "5 months", "breed": "Shih Tzu mix", "emoji": "🐩", "description": "Still learning basic commands, house-training in progress." },
+  { "id": "a8", "name": "Simba", "type": "Cat", "age": "2 years", "breed": "Ginger Tabby", "emoji": "🐈‍⬛", "description": "Confident and vocal, follows you from room to room." }
+]

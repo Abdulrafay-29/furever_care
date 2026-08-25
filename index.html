@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FurEver Care — They Deserve Forever Love</title>
+<link rel="icon" href="assets/images/paw-favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a href="#/" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="34" height="34">
+          <ellipse cx="24" cy="30" rx="12" ry="10" fill="currentColor"/>
+          <ellipse cx="10" cy="16" rx="5" ry="6" fill="currentColor"/>
+          <ellipse cx="38" cy="16" rx="5" ry="6" fill="currentColor"/>
+          <ellipse cx="16" cy="8" rx="4" ry="5" fill="currentColor"/>
+          <ellipse cx="32" cy="8" rx="4" ry="5" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>FurEver Care</strong>
+        <em>They deserve forever love</em>
+      </span>
+    </a>
+
+    <nav class="primary-nav" id="primary-nav" aria-label="Section navigation"></nav>
+
+    <div class="header-user" id="header-user" hidden>
+      <span class="user-chip">
+        <span class="user-chip-label">Signed in as</span>
+        <span class="user-chip-name" id="header-user-name"></span>
+      </span>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" id="ticker" aria-live="off">
+  <div class="ticker-track" id="ticker-track"></div>
+</div>
+
+<main id="app" class="app-main"></main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark small" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="22" height="22">
+          <ellipse cx="24" cy="30" rx="12" ry="10" fill="currentColor"/>
+          <ellipse cx="10" cy="16" rx="5" ry="6" fill="currentColor"/>
+          <ellipse cx="38" cy="16" rx="5" ry="6" fill="currentColor"/>
+          <ellipse cx="16" cy="8" rx="4" ry="5" fill="currentColor"/>
+          <ellipse cx="32" cy="8" rx="4" ry="5" fill="currentColor"/>
+        </svg>
+      </span>
+      <p>FurEver Care — a student project built for the TechWiz 6 pet care brief.</p>
+    </div>
+    <p class="footer-visitors">Visitors today: <span id="visitor-count">—</span></p>
+  </div>
+</footer>
+
+<script type="module" src="js/router.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "successStories": [
+    { "petName": "Max", "story": "Adopted after 6 months at the shelter, Max now hikes every weekend with his new family.", "emoji": "🐾" },
+    { "petName": "Daisy", "story": "Once malnourished and scared of people, Daisy has become the friendliest greeter at her new home's front door.", "emoji": "🌼" },
+    { "petName": "Oreo", "story": "Paired with a senior citizen through our companion program, Oreo now naps in the sun every afternoon.", "emoji": "🐈" }
+  ],
+  "events": [
+    { "title": "Weekend Adoption Drive", "date": "Sep 6, 2026", "location": "Shelter Courtyard, Karachi", "description": "Meet 20+ adoptable pets, on-site paperwork, and reduced adoption fees." },
+    { "title": "Free Vaccination Camp", "date": "Sep 20, 2026", "location": "Community Grounds, Block 4", "description": "Free core vaccinations for shelter and community pets, first-come basis." },
+    { "title": "Foster Volunteer Orientation", "date": "Oct 3, 2026", "location": "Shelter Meeting Room", "description": "Learn what fostering involves and how to sign up for short-term care." }
+  ]
+}

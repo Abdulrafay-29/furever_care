@@ -1,0 +1,44 @@
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.view-enter {
+  animation: fade-up 0.32s ease both;
+}
+
+.card, .btn, .filter-chip, .category-option .option-face {
+  will-change: transform;
+}
+
+.card-grid .card {
+  animation: fade-up 0.35s ease both;
+}
+.card-grid .card:nth-child(2) { animation-delay: 0.04s; }
+.card-grid .card:nth-child(3) { animation-delay: 0.08s; }
+.card-grid .card:nth-child(4) { animation-delay: 0.12s; }
+.card-grid .card:nth-child(5) { animation-delay: 0.16s; }
+.card-grid .card:nth-child(6) { animation-delay: 0.2s; }
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pulse-dot {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--marigold);
+  animation: pulse 1.6s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}

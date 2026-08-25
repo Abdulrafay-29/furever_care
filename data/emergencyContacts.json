@@ -1,0 +1,7 @@
+[
+  { "name": "FurEver Care 24/7 Emergency Line", "number": "+92 21 111 987 654", "note": "First point of contact for after-hours emergencies" },
+  { "name": "Pet Poison Helpline", "number": "+92 21 3455 0011", "note": "For suspected ingestion of toxic food, plants, or chemicals" },
+  { "name": "Karachi Animal Rescue Unit", "number": "+92 21 3512 8899", "note": "Injured or stray animal rescue and transport" },
+  { "name": "Avian & Exotic Emergency Desk", "number": "+92 21 3499 2200", "note": "For birds, reptiles, and small exotic pets" },
+  { "name": "Blood Bank for Animals (K9/Feline)", "number": "+92 21 3477 6620", "note": "Emergency transfusion coordination" }
+]

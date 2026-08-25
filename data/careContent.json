@@ -1,0 +1,19 @@
+{
+  "feedingGuide": [
+    { "stage": "Puppies (2–6 months)", "detail": "3–4 small meals a day, puppy-formula kibble, fresh water always available." },
+    { "stage": "Kittens (2–6 months)", "detail": "4 small meals a day, wet food helps with hydration and easier chewing." },
+    { "stage": "Adult dogs", "detail": "2 meals a day, portion by weight, avoid feeding right before or after exercise." },
+    { "stage": "Adult cats", "detail": "2–3 measured meals a day, free access to water, watch for overeating with indoor cats." },
+    { "stage": "Senior pets", "detail": "Smaller, more frequent meals, joint-support formulas, monitor weight monthly." }
+  ],
+  "healthTips": [
+    { "title": "Oral care", "detail": "Brush 2–3 times a week and offer dental chews to reduce plaque buildup." },
+    { "title": "Weight monitoring", "detail": "Check rib visibility monthly, a slight waistline from above is a healthy sign." },
+    { "title": "Common conditions", "detail": "Watch for excessive scratching, limping, or changes in appetite, these often signal early issues." }
+  ],
+  "trainingTips": [
+    { "title": "Basic recall", "detail": "Practice 'come' in short, low-distraction sessions before adding outdoor distractions." },
+    { "title": "Crate comfort", "detail": "Introduce the crate gradually with treats so it becomes a safe space, not a punishment." },
+    { "title": "Leash manners", "detail": "Reward loose-leash walking often in the first two weeks to build the habit early." }
+  ]
+}

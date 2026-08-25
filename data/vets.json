@@ -1,0 +1,63 @@
+[
+  {
+    "id": "v1",
+    "name": "Dr. Ayesha Raza",
+    "specialization": "Small Animal Internal Medicine",
+    "contact": "ayesha.raza@fureverclinic.example",
+    "phone": "+92 300 1234567",
+    "emoji": "🩺",
+    "slots": [
+      { "time": "9:00 AM", "status": "available" },
+      { "time": "9:30 AM", "status": "booked" },
+      { "time": "10:00 AM", "status": "available" },
+      { "time": "10:30 AM", "status": "booked" },
+      { "time": "11:30 AM", "status": "available" },
+      { "time": "2:00 PM", "status": "available" },
+      { "time": "2:30 PM", "status": "booked" },
+      { "time": "3:00 PM", "status": "available" }
+    ],
+    "caseStudies": [
+      { "title": "Recovery after limb fracture", "summary": "6-year-old Labrador regained full mobility after 8 weeks of splinting and hydrotherapy." },
+      { "title": "Managing feline diabetes", "summary": "Diet change and insulin routine stabilised blood glucose in a 9-year-old cat within a month." }
+    ]
+  },
+  {
+    "id": "v2",
+    "name": "Dr. Hamza Sheikh",
+    "specialization": "Surgery & Orthopedics",
+    "contact": "hamza.sheikh@fureverclinic.example",
+    "phone": "+92 301 7654321",
+    "emoji": "🦴",
+    "slots": [
+      { "time": "10:00 AM", "status": "booked" },
+      { "time": "10:30 AM", "status": "available" },
+      { "time": "11:00 AM", "status": "available" },
+      { "time": "12:00 PM", "status": "booked" },
+      { "time": "1:00 PM", "status": "available" },
+      { "time": "3:30 PM", "status": "available" }
+    ],
+    "caseStudies": [
+      { "title": "Hip dysplasia correction", "summary": "German Shepherd, age 4, returned to normal gait 10 weeks post-surgery." },
+      { "title": "Cruciate ligament repair", "summary": "Cross-breed rescue dog cleared for light exercise after 6-week recovery plan." }
+    ]
+  },
+  {
+    "id": "v3",
+    "name": "Dr. Sana Iqbal",
+    "specialization": "Exotic & Avian Care",
+    "contact": "sana.iqbal@fureverclinic.example",
+    "phone": "+92 333 4455667",
+    "emoji": "🦜",
+    "slots": [
+      { "time": "9:30 AM", "status": "available" },
+      { "time": "11:00 AM", "status": "booked" },
+      { "time": "11:30 AM", "status": "available" },
+      { "time": "1:30 PM", "status": "available" },
+      { "time": "4:00 PM", "status": "booked" }
+    ],
+    "caseStudies": [
+      { "title": "Feather plucking in cockatiel", "summary": "Resolved through enrichment changes and a diet review over 3 weeks." },
+      { "title": "Rabbit dental overgrowth", "summary": "Routine filing and hay-based diet adjustment stopped recurring drooling." }
+    ]
+  }
+]

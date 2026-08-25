@@ -1,0 +1,306 @@
+/* ---------------------------------------------------
+   Signature element: the scalloped awning edge.
+   Used under hero blocks and card headers, a nod to
+   the striped shop awning in the FurEver Care mark.
+--------------------------------------------------- */
+.awning {
+  height: 22px;
+  background: var(--peach);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+}
+.awning-scallop {
+  height: 12px;
+  background: var(--white);
+}
+
+/* Hero */
+.hero {
+  background: var(--sky);
+  border-radius: var(--radius-lg);
+  padding: 48px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 32px;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+.hero p.lede { font-size: 1.08rem; max-width: 46ch; }
+.hero-art { display: flex; justify-content: center; }
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; padding: 32px 24px; text-align: center; }
+  .hero p.lede { margin-inline: auto; }
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.98rem;
+  border: 2px solid transparent;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn:hover { text-decoration: none; transform: translateY(-2px); }
+.btn:active { transform: translateY(0); }
+
+.btn-primary { background: var(--teal); color: var(--white); box-shadow: 0 10px 22px -10px rgba(45, 99, 179, 0.55); }
+.btn-primary:hover { background: var(--peach-deep); }
+
+.btn-secondary { background: var(--white); color: var(--teal-deep); border-color: rgba(77, 136, 216, 0.35); }
+.btn-secondary:hover { background: var(--cream-deep); }
+
+.btn-ghost { background: transparent; color: var(--ink-soft); border-color: rgba(77, 136, 216, 0.22); }
+.btn-ghost:hover { border-color: var(--peach-deep); color: var(--peach-deep); background: var(--cream-deep); }
+
+.btn[disabled] { opacity: 0.55; cursor: not-allowed; transform: none !important; }
+
+/* Cards */
+.card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  border: 1px solid rgba(77, 136, 216, 0.1);
+}
+.card-body { padding: 22px; }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+/* Product card */
+.product-card {
+  display: flex;
+  flex-direction: column;
+}
+.product-card .thumb {
+  aspect-ratio: 4/3;
+  background: var(--sky);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+}
+.product-card .tag {
+  align-self: flex-start;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--teal-deep);
+  background: var(--cream-deep);
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.product-card h3 { font-size: 1.05rem; margin-bottom: 4px; }
+.product-card .desc { font-size: 0.88rem; margin-bottom: 12px; flex: 1; }
+.product-card .price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.product-card .price { font-family: var(--font-display); font-weight: 700; color: var(--peach-deep); font-size: 1.1rem; }
+
+/* Pet card (adoption gallery) */
+.pet-card .thumb { font-size: 3rem; background: var(--sky); }
+.pet-card .meta { display: flex; gap: 10px; font-size: 0.82rem; color: var(--ink-soft); margin-bottom: 6px; }
+
+/* Filter / sort bar */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.toolbar .search-box {
+  position: relative;
+  flex: 1;
+  min-width: 200px;
+}
+.toolbar input[type="search"] {
+  width: 100%;
+  padding: 11px 16px 11px 38px;
+  border-radius: 999px;
+  border: 2px solid rgba(77, 136, 216, 0.15);
+  background: var(--white);
+}
+.toolbar .search-box::before {
+  content: "⌕";
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ink-soft);
+  font-size: 1.1rem;
+}
+.chip-select {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 2px solid rgba(77, 136, 216, 0.15);
+  background: var(--white);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.filter-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.filter-chip {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 2px solid rgba(77, 136, 216, 0.15);
+  background: rgba(255, 255, 255, 0.9);
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+.filter-chip.is-active { background: var(--peach); border-color: var(--peach-deep); color: var(--white); }
+
+/* Forms */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-weight: 700; font-size: 0.9rem; }
+.field input, .field select, .field textarea {
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  border: 2px solid rgba(77, 136, 216, 0.15);
+  background: var(--white);
+}
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--teal); }
+.field textarea { resize: vertical; min-height: 100px; }
+@media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+
+/* Radio category picker on the landing page */
+.category-picker {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 18px 0 28px;
+}
+.category-option {
+  position: relative;
+}
+.category-option input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  cursor: pointer;
+}
+.category-option .option-face {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 12px;
+  border-radius: var(--radius-md);
+  border: 2px solid rgba(77, 136, 216, 0.15);
+  background: rgba(255, 255, 255, 0.94);
+  text-align: center;
+  font-weight: 700;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.category-option .option-face .emoji { font-size: 1.8rem; }
+.category-option input:checked + .option-face {
+  border-color: var(--teal);
+  background: var(--cream-deep);
+  color: var(--teal-deep);
+}
+.category-option input:focus-visible + .option-face { outline: 3px solid var(--teal-deep); outline-offset: 2px; }
+@media (max-width: 640px) { .category-picker { grid-template-columns: 1fr; } }
+
+/* Sidebar sub-nav (pet owner / vet pages) */
+.subnav a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  color: var(--ink-soft);
+  margin-bottom: 4px;
+  border: 1px solid transparent;
+}
+.subnav a:hover { background: var(--cream-deep); text-decoration: none; }
+.subnav a.is-active { background: var(--teal); color: var(--white); border-color: rgba(255,255,255,0.3); }
+
+/* Info list (emergency contacts, static tables) */
+.info-table { width: 100%; border-collapse: collapse; }
+.info-table th, .info-table td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid #efe8da;
+}
+.info-table th { font-family: var(--font-display); color: var(--teal-deep); background: var(--cream-deep); }
+
+/* Badges / stat strip */
+.stat-strip {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+.stat-strip .stat { display: flex; flex-direction: column; }
+.stat-strip .stat strong { font-family: var(--font-display); font-size: 1.4rem; color: var(--teal-deep); }
+.stat-strip .stat span { font-size: 0.8rem; color: var(--ink-soft); }
+
+/* Empty state */
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--ink-soft);
+}
+.empty-state .paw { font-size: 2.4rem; margin-bottom: 10px; }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid rgba(37, 27, 68, 0.08);
+  background: var(--cream);
+  padding: 22px 24px;
+}
+.footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.footer-brand { display: flex; align-items: center; gap: 10px; }
+.footer-brand p { margin: 0; font-size: 0.85rem; }
+
+/* Time slot grid (vet page) */
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 10px;
+}
+.slot {
+  padding: 10px 8px;
+  border-radius: var(--radius-sm);
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.88rem;
+  border: 2px solid rgba(77, 136, 216, 0.15);
+}
+.slot.available { color: var(--teal-deep); border-color: var(--teal); background: var(--sky); }
+.slot.booked { color: #7e8698; background: var(--cream-deep); text-decoration: line-through; }
+
+/* Map placeholder */
+.map-embed {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 0;
+  width: 100%;
+  height: 280px;
+}
